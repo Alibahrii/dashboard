@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(#103, #003);
+  display: flex;
+  font-family: sans-serif;
+}
+ul {
+  list-style: none;
+  margin: 0;
+}
+ul li a {
+  background-color: blue;
+}
+.side-bar {
+  height: body;
+  width: 60px;
+  background-color: #123;
+  overflow: hidden;
+  transition: all 0.8s;
+}
+.side-bar ul li a i {
+  font-size: 30px;
+}
+.side-bar ul li a span {
+  display: none;
+  transition: all 0.8s;
+}
+.side-bar:hover {
+  width: 260px;
+  span {
+    display: block;
+  }
+}
+.content {
+  background-color: #123;
+  width: 100%;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+}
+.nav .box-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+.nav .box-image img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+.nav h2 {
+  text-transform: capitalize;
+  color: #fff;
+  padding-left: 20px;
+}
+
+ul {
+  background-color: #123;
+  width: 100%;
+  height: body;
+  position: relative;
+}
+ul li a {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  color: #fff;
+  transition: 0.5s;
+}
+.box {
+  transition: 0.5s;
+}
+ul li a:hover,
+.active,
+div.header:hover,
+.box:hover {
+  background-color: #006;
+}
+
+ul li a {
+  display: flex;
+  align-items: center;
+}
+ul li a span {
+  padding-left: 20px;
+}
+@media (min-width: 250px) and (max-width: 370px) {
+  .side-bar:hover .box-image {
+    display: none;
+  }
+  .nav .box-image img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+  }
+  .nav .box-image img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+  }
+  .nav h2 {
+    font-size: 14px;
+  }
+  span {
+    font-size: 10px;
+  }
+}
+.header {
+  background-color: #00c;
+  border-radius: 10px;
+  margin: 5px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+  color: #fff;
+  transition: 0.8s;
+}
+.boxes {
+  background-color: #123;
+  display: flex;
+  flex-wrap: wrap;
+  height: 200px;
+}
+.box {
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  width: 48%;
+  margin: 6px;
+  justify-content: space-around;
+  border-radius: 6px;
+}
+.box i {
+  font-size: 40px;
+  color: #00c;
+}
+
+@media (min-width: 250px) and (max-width: 660px) {
+  .box {
+    width: 100%;
+    height: 90px;
+  }
+  .boxes {
+    height: fit-content;
+  }
+  ul:hover {
+    & i {
+      display: none;
+    }
+    ul a {
+      font-size: 10px;
+      padding: 0;
+    }
+  }
+}
+ul {
+  height: 100%;
+  position: relative;
+}
+.log-out {
+  display: block;
+  position: absolute;
+  bottom: 130px;
+  width: 100%;
+}
+/* Table */
+
+table {
+  width: 100%;
+  border: solid 1px #fff;
+  border-radius: 8px;
+  color: white;
+  text-align: center;
+}
+tr {
+  text-align: center;
+}
+thead tr {
+  background-color: #00c;
+  color: white;
+  font-size: 18px;
+}
+.pe {
+  background-color: #900;
+  border-radius: 20px;
+}
+.av {
+  background-color: rgb(9, 255, 0);
+  border-radius: 20px;
+}
+
+.title h2 {
+  font-size: 14px;
+}
+.side-bar {
+  transition: 0.8s;
+}
+@media (min-width: 250px) and (max-width: 400px) {
+  ul:hover li a i {
+    display: block;
+  }
+  ul:hover li a span {
+    display: none;
+  }
+  .side-bar:hover {
+    ul li a i {
+      display: block;
+    }
+    ul li a span {
+      display: none;
+      transition: 0.8s;
+    }
+    ul li a {
+      margin-top: 6px;
+    }
+    .title h2 {
+      padding: 10px;
+    }
+  }
+}
+table {
+  height: 300px;
+}
+td,
+th {
+  border-right: 1px solid white;
+  table-layout: auto;
+}
